@@ -1,0 +1,27 @@
+[project]
+name = "gym-churn-prediction"
+version = "0.1.0"
+description = "End-to-end ML-сервис для прогнозирования оттока клиентов фитнес-клуба (CatBoost, Optuna, FastAPI, Docker)"
+readme = "README.md"
+authors = [
+    { name = "Vadim", email = "whynotyuno@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "catboost>=1.2.10",
+    "fastapi>=0.165.0",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "uvicorn>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "optuna>=4.0.0",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+]
