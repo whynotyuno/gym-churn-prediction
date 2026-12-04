@@ -6,7 +6,11 @@ dist/
 wheels/
 *.egg-info
 catboost_info/
-
+.pytest_cache/
+.ruff_cache/
+.env
+.ipynb_checkpoints/
+.DS_Store
 
 # Virtual environments
 .venv

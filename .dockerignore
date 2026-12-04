@@ -1,3 +1,9 @@
 .venv
 __pycache__
 *.csv
+.git
+.github
+.pytest_cache
+.ruff_cache
+tests
+*.ipynb.
