@@ -1,9 +1,8 @@
 
 
-import pandas as pd 
-from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score
-from sklearn.metrics import classification_report
+import pandas as pd
 from catboost import CatBoostClassifier
+from sklearn.model_selection import StratifiedKFold, cross_val_score, train_test_split
 
 df = pd.read_csv("data/gym_churn.csv")
 df["freq_diff"] = df["Avg_class_frequency_current_month"] - df["Avg_class_frequency_total"]

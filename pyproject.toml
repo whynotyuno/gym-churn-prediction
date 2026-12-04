@@ -17,11 +17,14 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "httpx>=0.29.0",
     "ipykernel>=7.4.0",
     "jupyter>=1.1.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "optuna>=4.0.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
 ]

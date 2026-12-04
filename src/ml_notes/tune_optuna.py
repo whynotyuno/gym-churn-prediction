@@ -1,10 +1,15 @@
+import numpy as np
 import optuna as op
 import pandas as pd
-from sklearn.model_selection import cross_val_score, StratifiedKFold, train_test_split
 from catboost import CatBoostClassifier
-from sklearn.metrics import roc_auc_score, classification_report, average_precision_score, brier_score_loss, confusion_matrix 
-import numpy as np
-
+from sklearn.metrics import (
+    average_precision_score,
+    brier_score_loss,
+    classification_report,
+    confusion_matrix,
+    roc_auc_score,
+)
+from sklearn.model_selection import StratifiedKFold, cross_val_score, train_test_split
 
 df = pd.read_csv("data/gym_churn.csv")
 df["freq_diff"] = (
