@@ -6,7 +6,7 @@ dist/
 wheels/
 *.egg-info
 catboost_info/
-test
+
 
 # Virtual environments
 .venv
