@@ -1,7 +1,7 @@
 # gym-churn-prediction: прогноз оттока клиентов фитнес-клуба
 
 REST API на FastAPI, который по данным о клиенте предсказывает вероятность его ухода (churn). Модель: CatBoost, обученная на датасете `gym_churn.csv`.
-
+## Website: https://gym-churn-prediction.onrender.com/docs
 ## Стек
 
 - Python 3.13

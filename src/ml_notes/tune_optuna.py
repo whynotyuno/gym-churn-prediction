@@ -78,7 +78,7 @@ max_profit = float("-inf")
 
 def calc_profit(y_true, proba, thresh: float) -> float:
     preds = (proba >= thresh).astype(int)
-    tn, fp, fn, tp = confusion_matrix(y_true, preds).ravel()
+    _tn, fp, _fn, tp = confusion_matrix(y_true, preds).ravel()
     profit = tp * (LTV_SAVED * RETENTION_RATE - OFFER_COST) - fp * OFFER_COST
     return float(profit)
 
